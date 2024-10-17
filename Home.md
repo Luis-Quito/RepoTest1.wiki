@@ -11,4 +11,23 @@ Esta es la evidencia de que ya está instalado el git
 
 3-. Sincronización
 
+1. Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
+
+![Captura de pantalla 2024-10-17 121903](https://github.com/user-attachments/assets/5bde74da-fc19-4206-ac83-78a3bc1fbb73)
+
+![Captura de pantalla 2024-10-17 123510](https://github.com/user-attachments/assets/1807abfb-551e-4f19-b78d-9ae722df097a)
+
+![Captura de pantalla 2024-10-17 123624](https://github.com/user-attachments/assets/04f08aba-fa78-4eb5-bc74-ab390fa4499b)
+
+![Captura de pantalla 2024-10-17 123812](https://github.com/user-attachments/assets/401c2117-d2ca-4e56-aefb-7a7509e712c9)
+
+![Captura de pantalla 2024-10-17 123833](https://github.com/user-attachments/assets/73ecf9d4-47bf-43ae-a843-255fc024aaf8)
+
+![Captura de pantalla 2024-10-17 123912](https://github.com/user-attachments/assets/b1e2d9c2-b3b3-48d0-a128-b96613f2ac70)
+
+![Captura de pantalla 2024-10-17 124006](https://github.com/user-attachments/assets/25336dbb-16e2-49d0-bf48-93eda2d3e4fc)
+
+![Captura de pantalla 2024-10-17 124006](https://github.com/user-attachments/assets/1d74b4a3-94db-4f7c-acd1-bbfe464f90b7)
+
+
 
