@@ -27,7 +27,9 @@ Esta es la evidencia de que ya está instalado el git
 
 ![Captura de pantalla 2024-10-17 124006](https://github.com/user-attachments/assets/25336dbb-16e2-49d0-bf48-93eda2d3e4fc)
 
-![Captura de pantalla 2024-10-17 124006](https://github.com/user-attachments/assets/1d74b4a3-94db-4f7c-acd1-bbfe464f90b7)
+![Captura de pantalla 2024-10-17 124006](https://github.com/user-attachments/assets/6ee9da49-b41f-42fd-a93a-1e0d0fcfab95)
+
+
 
 
 
