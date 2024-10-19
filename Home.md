@@ -31,5 +31,25 @@ Esta es la evidencia de que ya está instalado el git
 
 ![Captura de pantalla 2024-10-17 150114](https://github.com/user-attachments/assets/8ed12f27-42d2-405f-a049-389d2bbcf16d)
 
+![Captura de pantalla 2024-10-18 202417](https://github.com/user-attachments/assets/5503f06d-134a-466c-9672-58fb8efb668b)
+
+2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+
+![Captura de pantalla 2024-10-18 202656](https://github.com/user-attachments/assets/196640e9-ac83-4027-8393-706a667c14d3)
+
+![Captura de pantalla 2024-10-18 202809](https://github.com/user-attachments/assets/d443caf8-bfbe-46c1-9f62-cca953b1bf32)
+
+3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
+
+Ejemplo básico de Java
+Versionado a través de Git
+Manejado desde GitHub
+Recuerde usar la sentencia
+
+System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+
+![Captura de pantalla 2024-10-18 203528](https://github.com/user-attachments/assets/532489eb-2638-4a74-905d-f573ae0f26f8)
+
+4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
 
 
